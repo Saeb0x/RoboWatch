@@ -21,7 +21,5 @@ RoboWatch App is an android mobile application designed to provide remote contro
 ## RoboWatch
 ![RoboWatch](https://github.com/Saeb0x/RoboWatch/assets/56490771/4e359712-13a6-4d4a-95e6-dc75fbcc6289)
 
-## Read More
-[RoboWatch](https://www.linkedin.com/posts/asifss_meet-robowatch-v1-for-our-capstone-project-activity-7080127000253792256-uaou?utm_source=share&utm_medium=member_desktop).
 ## Note
 Please note that RoboWatch App was developed as part of a capstone project for a university course. As a result, it may have certain limitations and constraints due to the scope and nature of the project.
